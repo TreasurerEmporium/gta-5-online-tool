@@ -1,0 +1,8 @@
+# db9s-05d910
+target/
+*.class
+bin/
+Thumbs.db
+composer.lock
+*.lock.bak
+# pemg-510e
