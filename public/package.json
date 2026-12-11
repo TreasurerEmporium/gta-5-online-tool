@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Gta5OnlineTool": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "5bcd-970d"
+}
